@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="124" height="34" viewBox="0 0 124 34" role="img" aria-label="GitHub">
+  <title>GitHub</title>
+  <desc>Link button for GitHub</desc>
+  <style>
+    .btn-label { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; font-size: 12px; font-weight: 600; }
+  </style>
+  <rect x="0.5" y="0.5" width="123" height="33" rx="8" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+  <rect x="14" y="13" width="8" height="8" rx="2" fill="#56d364"/>
+  <text x="30" y="21" class="btn-label" fill="#f0f6fc">GitHub</text>
+</svg>

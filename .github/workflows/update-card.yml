@@ -1,0 +1,65 @@
+name: Update Profile Card
+
+on:
+  schedule:
+    - cron: "17 */2 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-profile-card
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: pip install requests beautifulsoup4 Pillow numpy
+
+      - name: Fetch snapshot and rebuild SVG + README
+        env:
+          GITHUB_TOKEN: ${{ secrets.PROFILE_TOKEN || secrets.GITHUB_TOKEN }}
+        run: |
+          python scripts/fetch_snapshot.py
+          python scripts/render_card.py
+          python scripts/render_readme.py
+
+      - name: Check for changes
+        id: diff
+        run: |
+          if [ -z "$(git status --porcelain data/snapshot.json card.svg README.md buttons/)" ]; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            echo "Nothing changed; skipping PNG, checks, and commit."
+          else
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Render still PNG (reduced motion)
+        if: steps.diff.outputs.changed == 'true'
+        run: python scripts/render_png.py
+
+      - name: Run verification checks
+        if: steps.diff.outputs.changed == 'true'
+        env:
+          GITHUB_TOKEN: ${{ secrets.PROFILE_TOKEN || secrets.GITHUB_TOKEN }}
+        run: python scripts/check.py
+
+      - name: Commit and push updates
+        if: steps.diff.outputs.changed == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/snapshot.json card.svg card.png README.md buttons/
+          git commit -m "chore: update profile card"
+          git push
