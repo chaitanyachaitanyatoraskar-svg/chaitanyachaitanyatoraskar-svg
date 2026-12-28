@@ -419,7 +419,7 @@
   <line x1="36" y1="854" x2="924" y2="854" stroke="#21262d" stroke-width="1"/>
   <rect x="36" y="882" width="8" height="8" rx="1.5" fill="#2ea043"/>
   <text x="52" y="890" class="sec-title" fill="#56d364">PUBLIC ACTIVITY</text>
-  <text x="924" y="890" text-anchor="end" class="sec-sub" fill="#8b949e">JAN 1 – DEC 28, 2026</text>
+  <text x="924" y="890" text-anchor="end" class="sec-sub" fill="#8b949e">JAN 1 – DEC 29, 2026</text>
   <g class="anim-row" style="animation-delay:1.45s"><text x="36" y="948" class="act-icon" fill="#56d364">○</text><text x="64" y="952" class="act-num" fill="#f0f6fc">270</text><text x="36" y="980" class="act-label" fill="#8b949e">Commits</text></g>
   <line x1="242" y1="918" x2="242" y2="986" stroke="#21262d" stroke-width="1"/>
   <g class="anim-row" style="animation-delay:1.53s"><text x="258" y="948" class="act-icon" fill="#56d364">⎇</text><text x="286" y="952" class="act-num" fill="#f0f6fc">2</text><text x="258" y="980" class="act-label" fill="#8b949e">Pull requests</text></g>
@@ -760,8 +760,9 @@
   <rect x="652" y="1252" width="15" height="15" rx="3" fill="#033a16" class="anim-pop" style="animation-delay:2.160s"/>
   <rect x="671" y="1138" width="15" height="15" rx="3" fill="#161b22" class="anim-pop" style="animation-delay:2.070s"/>
   <rect x="671" y="1157" width="15" height="15" rx="3" fill="#161b22" class="anim-pop" style="animation-delay:2.090s"/>
+  <rect x="671" y="1176" width="15" height="15" rx="3" fill="#161b22" class="anim-pop" style="animation-delay:2.110s"/>
   <text x="720" y="1172" class="streak-num" fill="#56d364">0 days</text><text x="720" y="1192" class="foot" fill="#8b949e">Current streak</text><text x="720" y="1230" class="streak-num" fill="#56d364">178 days</text><text x="720" y="1250" class="foot" fill="#8b949e">Active this year</text>
-  <text x="500" y="1316" class="foot" fill="#8b949e">Oct 25 – Dec 28</text><text x="760" y="1316" class="foot" fill="#8b949e">Less</text>
+  <text x="500" y="1316" class="foot" fill="#8b949e">Oct 25 – Dec 29</text><text x="760" y="1316" class="foot" fill="#8b949e">Less</text>
   <rect x="796" y="1305" width="12" height="12" rx="2" fill="#161b22"/>
   <rect x="812" y="1305" width="12" height="12" rx="2" fill="#033a16"/>
   <rect x="828" y="1305" width="12" height="12" rx="2" fill="#196c2e"/>
