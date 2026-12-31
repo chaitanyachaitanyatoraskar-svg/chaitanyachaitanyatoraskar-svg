@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="1368" viewBox="0 0 960 1368" role="img" aria-labelledby="card-title card-desc">
   <title id="card-title">Chaitanya Toraskar — GitHub Profile Card</title>
-  <desc id="card-desc">Animated pixel-art GitHub profile summary for chaitanyachaitanyatoraskar-svg showing selected work, stack, 296 contributions, and language share.</desc>
+  <desc id="card-desc">Animated pixel-art GitHub profile summary for chaitanyachaitanyatoraskar-svg showing selected work, stack, 0 contributions, and language share.</desc>
   <defs>
     <radialGradient id="portraitGlow" cx="50%" cy="50%" r="50%">
       <stop offset="0%" stop-color="#2ea043" stop-opacity="0.32"/>
@@ -419,14 +419,14 @@
   <line x1="36" y1="854" x2="924" y2="854" stroke="#21262d" stroke-width="1"/>
   <rect x="36" y="882" width="8" height="8" rx="1.5" fill="#2ea043"/>
   <text x="52" y="890" class="sec-title" fill="#56d364">PUBLIC ACTIVITY</text>
-  <text x="924" y="890" text-anchor="end" class="sec-sub" fill="#8b949e">JAN 1 – DEC 31, 2026</text>
-  <g class="anim-row" style="animation-delay:1.45s"><text x="36" y="948" class="act-icon" fill="#56d364">○</text><text x="64" y="952" class="act-num" fill="#f0f6fc">270</text><text x="36" y="980" class="act-label" fill="#8b949e">Commits</text></g>
+  <text x="924" y="890" text-anchor="end" class="sec-sub" fill="#8b949e">JAN 1 – JAN 1, 2027</text>
+  <g class="anim-row" style="animation-delay:1.45s"><text x="36" y="948" class="act-icon" fill="#56d364">○</text><text x="64" y="952" class="act-num" fill="#f0f6fc">0</text><text x="36" y="980" class="act-label" fill="#8b949e">Commits</text></g>
   <line x1="242" y1="918" x2="242" y2="986" stroke="#21262d" stroke-width="1"/>
-  <g class="anim-row" style="animation-delay:1.53s"><text x="258" y="948" class="act-icon" fill="#56d364">⎇</text><text x="286" y="952" class="act-num" fill="#f0f6fc">2</text><text x="258" y="980" class="act-label" fill="#8b949e">Pull requests</text></g>
+  <g class="anim-row" style="animation-delay:1.53s"><text x="258" y="948" class="act-icon" fill="#56d364">⎇</text><text x="286" y="952" class="act-num" fill="#f0f6fc">0</text><text x="258" y="980" class="act-label" fill="#8b949e">Pull requests</text></g>
   <line x1="464" y1="918" x2="464" y2="986" stroke="#21262d" stroke-width="1"/>
   <g class="anim-row" style="animation-delay:1.61s"><text x="480" y="948" class="act-icon" fill="#56d364">◎</text><text x="508" y="952" class="act-num" fill="#f0f6fc">0</text><text x="480" y="980" class="act-label" fill="#8b949e">Issues</text></g>
   <line x1="686" y1="918" x2="686" y2="986" stroke="#21262d" stroke-width="1"/>
-  <g class="anim-row" style="animation-delay:1.69s"><text x="702" y="948" class="act-icon" fill="#56d364">▣</text><text x="730" y="952" class="act-num" fill="#f0f6fc">24</text><text x="702" y="980" class="act-label" fill="#8b949e">Repos created</text></g>
+  <g class="anim-row" style="animation-delay:1.69s"><text x="702" y="948" class="act-icon" fill="#56d364">▣</text><text x="730" y="952" class="act-num" fill="#f0f6fc">0</text><text x="702" y="980" class="act-label" fill="#8b949e">Repos created</text></g>
   <line x1="36" y1="1024" x2="924" y2="1024" stroke="#21262d" stroke-width="1"/>
   <rect x="36" y="1052" width="8" height="8" rx="1.5" fill="#2ea043"/>
   <text x="52" y="1060" class="sec-title" fill="#56d364">LANGUAGES MOST USED</text>
@@ -694,77 +694,10 @@
   <rect x="252" y="1203" width="10" height="10" rx="2" fill="#033a16"/><text x="272" y="1212" class="lang-name" fill="#8b949e">CSS</text><text x="436" y="1212" text-anchor="end" class="lang-pct" fill="#f0f6fc">3.9%</text>
   <rect x="252" y="1239" width="10" height="10" rx="2" fill="#30363d"/><text x="272" y="1248" class="lang-name" fill="#8b949e">Other</text><text x="436" y="1248" text-anchor="end" class="lang-pct" fill="#f0f6fc">4.2%</text>
   <text x="36" y="1316" class="foot" fill="#8b949e">By code bytes in public, non-fork repos</text>
-  <text x="500" y="1108" class="big-contrib" fill="#f0f6fc">296</text><text x="615" y="1108" class="foot" fill="#8b949e">this year</text>
-  <rect x="500" y="1138" width="15" height="15" rx="3" fill="#161b22" class="anim-pop" style="animation-delay:1.800s"/>
-  <rect x="500" y="1157" width="15" height="15" rx="3" fill="#196c2e" class="anim-pop" style="animation-delay:1.820s"/>
-  <rect x="500" y="1176" width="15" height="15" rx="3" fill="#033a16" class="anim-pop" style="animation-delay:1.840s"/>
-  <rect x="500" y="1195" width="15" height="15" rx="3" fill="#161b22" class="anim-pop" style="animation-delay:1.860s"/>
-  <rect x="500" y="1214" width="15" height="15" rx="3" fill="#161b22" class="anim-pop" style="animation-delay:1.880s"/>
-  <rect x="500" y="1233" width="15" height="15" rx="3" fill="#033a16" class="anim-pop" style="animation-delay:1.900s"/>
-  <rect x="500" y="1252" width="15" height="15" rx="3" fill="#033a16" class="anim-pop" style="animation-delay:1.920s"/>
-  <rect x="519" y="1138" width="15" height="15" rx="3" fill="#161b22" class="anim-pop" style="animation-delay:1.830s"/>
-  <rect x="519" y="1157" width="15" height="15" rx="3" fill="#033a16" class="anim-pop" style="animation-delay:1.850s"/>
-  <rect x="519" y="1176" width="15" height="15" rx="3" fill="#161b22" class="anim-pop" style="animation-delay:1.870s"/>
-  <rect x="519" y="1195" width="15" height="15" rx="3" fill="#161b22" class="anim-pop" style="animation-delay:1.890s"/>
-  <rect x="519" y="1214" width="15" height="15" rx="3" fill="#033a16" class="anim-pop" style="animation-delay:1.910s"/>
-  <rect x="519" y="1233" width="15" height="15" rx="3" fill="#033a16" class="anim-pop" style="animation-delay:1.930s"/>
-  <rect x="519" y="1252" width="15" height="15" rx="3" fill="#161b22" class="anim-pop" style="animation-delay:1.950s"/>
-  <rect x="538" y="1138" width="15" height="15" rx="3" fill="#161b22" class="anim-pop" style="animation-delay:1.860s"/>
-  <rect x="538" y="1157" width="15" height="15" rx="3" fill="#033a16" class="anim-pop" style="animation-delay:1.880s"/>
-  <rect x="538" y="1176" width="15" height="15" rx="3" fill="#161b22" class="anim-pop" style="animation-delay:1.900s"/>
-  <rect x="538" y="1195" width="15" height="15" rx="3" fill="#161b22" class="anim-pop" style="animation-delay:1.920s"/>
-  <rect x="538" y="1214" width="15" height="15" rx="3" fill="#161b22" class="anim-pop" style="animation-delay:1.940s"/>
-  <rect x="538" y="1233" width="15" height="15" rx="3" fill="#196c2e" class="anim-pop" style="animation-delay:1.960s"/>
-  <rect x="538" y="1252" width="15" height="15" rx="3" fill="#033a16" class="anim-pop" style="animation-delay:1.980s"/>
-  <rect x="557" y="1138" width="15" height="15" rx="3" fill="#161b22" class="anim-pop" style="animation-delay:1.890s"/>
-  <rect x="557" y="1157" width="15" height="15" rx="3" fill="#161b22" class="anim-pop" style="animation-delay:1.910s"/>
-  <rect x="557" y="1176" width="15" height="15" rx="3" fill="#033a16" class="anim-pop" style="animation-delay:1.930s"/>
-  <rect x="557" y="1195" width="15" height="15" rx="3" fill="#161b22" class="anim-pop" style="animation-delay:1.950s"/>
-  <rect x="557" y="1214" width="15" height="15" rx="3" fill="#161b22" class="anim-pop" style="animation-delay:1.970s"/>
-  <rect x="557" y="1233" width="15" height="15" rx="3" fill="#033a16" class="anim-pop" style="animation-delay:1.990s"/>
-  <rect x="557" y="1252" width="15" height="15" rx="3" fill="#033a16" class="anim-pop" style="animation-delay:2.010s"/>
-  <rect x="576" y="1138" width="15" height="15" rx="3" fill="#161b22" class="anim-pop" style="animation-delay:1.920s"/>
-  <rect x="576" y="1157" width="15" height="15" rx="3" fill="#161b22" class="anim-pop" style="animation-delay:1.940s"/>
-  <rect x="576" y="1176" width="15" height="15" rx="3" fill="#033a16" class="anim-pop" style="animation-delay:1.960s"/>
-  <rect x="576" y="1195" width="15" height="15" rx="3" fill="#033a16" class="anim-pop" style="animation-delay:1.980s"/>
-  <rect x="576" y="1214" width="15" height="15" rx="3" fill="#161b22" class="anim-pop" style="animation-delay:2.000s"/>
-  <rect x="576" y="1233" width="15" height="15" rx="3" fill="#161b22" class="anim-pop" style="animation-delay:2.020s"/>
-  <rect x="576" y="1252" width="15" height="15" rx="3" fill="#033a16" class="anim-pop" style="animation-delay:2.040s"/>
-  <rect x="595" y="1138" width="15" height="15" rx="3" fill="#033a16" class="anim-pop" style="animation-delay:1.950s"/>
-  <rect x="595" y="1157" width="15" height="15" rx="3" fill="#033a16" class="anim-pop" style="animation-delay:1.970s"/>
-  <rect x="595" y="1176" width="15" height="15" rx="3" fill="#161b22" class="anim-pop" style="animation-delay:1.990s"/>
-  <rect x="595" y="1195" width="15" height="15" rx="3" fill="#161b22" class="anim-pop" style="animation-delay:2.010s"/>
-  <rect x="595" y="1214" width="15" height="15" rx="3" fill="#033a16" class="anim-pop" style="animation-delay:2.030s"/>
-  <rect x="595" y="1233" width="15" height="15" rx="3" fill="#033a16" class="anim-pop" style="animation-delay:2.050s"/>
-  <rect x="595" y="1252" width="15" height="15" rx="3" fill="#033a16" class="anim-pop" style="animation-delay:2.070s"/>
-  <rect x="614" y="1138" width="15" height="15" rx="3" fill="#161b22" class="anim-pop" style="animation-delay:1.980s"/>
-  <rect x="614" y="1157" width="15" height="15" rx="3" fill="#033a16" class="anim-pop" style="animation-delay:2.000s"/>
-  <rect x="614" y="1176" width="15" height="15" rx="3" fill="#56d364" class="anim-pop" style="animation-delay:2.020s"/>
-  <rect x="614" y="1195" width="15" height="15" rx="3" fill="#196c2e" class="anim-pop" style="animation-delay:2.040s"/>
-  <rect x="614" y="1214" width="15" height="15" rx="3" fill="#161b22" class="anim-pop" style="animation-delay:2.060s"/>
-  <rect x="614" y="1233" width="15" height="15" rx="3" fill="#196c2e" class="anim-pop" style="animation-delay:2.080s"/>
-  <rect x="614" y="1252" width="15" height="15" rx="3" fill="#161b22" class="anim-pop" style="animation-delay:2.100s"/>
-  <rect x="633" y="1138" width="15" height="15" rx="3" fill="#161b22" class="anim-pop" style="animation-delay:2.010s"/>
-  <rect x="633" y="1157" width="15" height="15" rx="3" fill="#033a16" class="anim-pop" style="animation-delay:2.030s"/>
-  <rect x="633" y="1176" width="15" height="15" rx="3" fill="#161b22" class="anim-pop" style="animation-delay:2.050s"/>
-  <rect x="633" y="1195" width="15" height="15" rx="3" fill="#161b22" class="anim-pop" style="animation-delay:2.070s"/>
-  <rect x="633" y="1214" width="15" height="15" rx="3" fill="#161b22" class="anim-pop" style="animation-delay:2.090s"/>
-  <rect x="633" y="1233" width="15" height="15" rx="3" fill="#033a16" class="anim-pop" style="animation-delay:2.110s"/>
-  <rect x="633" y="1252" width="15" height="15" rx="3" fill="#033a16" class="anim-pop" style="animation-delay:2.130s"/>
-  <rect x="652" y="1138" width="15" height="15" rx="3" fill="#033a16" class="anim-pop" style="animation-delay:2.040s"/>
-  <rect x="652" y="1157" width="15" height="15" rx="3" fill="#033a16" class="anim-pop" style="animation-delay:2.060s"/>
-  <rect x="652" y="1176" width="15" height="15" rx="3" fill="#161b22" class="anim-pop" style="animation-delay:2.080s"/>
-  <rect x="652" y="1195" width="15" height="15" rx="3" fill="#033a16" class="anim-pop" style="animation-delay:2.100s"/>
-  <rect x="652" y="1214" width="15" height="15" rx="3" fill="#196c2e" class="anim-pop" style="animation-delay:2.120s"/>
-  <rect x="652" y="1233" width="15" height="15" rx="3" fill="#161b22" class="anim-pop" style="animation-delay:2.140s"/>
-  <rect x="652" y="1252" width="15" height="15" rx="3" fill="#033a16" class="anim-pop" style="animation-delay:2.160s"/>
-  <rect x="671" y="1138" width="15" height="15" rx="3" fill="#161b22" class="anim-pop" style="animation-delay:2.070s"/>
-  <rect x="671" y="1157" width="15" height="15" rx="3" fill="#161b22" class="anim-pop" style="animation-delay:2.090s"/>
-  <rect x="671" y="1176" width="15" height="15" rx="3" fill="#161b22" class="anim-pop" style="animation-delay:2.110s"/>
-  <rect x="671" y="1195" width="15" height="15" rx="3" fill="#161b22" class="anim-pop" style="animation-delay:2.130s"/>
-  <rect x="671" y="1214" width="15" height="15" rx="3" fill="#161b22" class="anim-pop" style="animation-delay:2.150s"/>
-  <text x="720" y="1172" class="streak-num" fill="#56d364">0 days</text><text x="720" y="1192" class="foot" fill="#8b949e">Current streak</text><text x="720" y="1230" class="streak-num" fill="#56d364">178 days</text><text x="720" y="1250" class="foot" fill="#8b949e">Active this year</text>
-  <text x="500" y="1316" class="foot" fill="#8b949e">Oct 25 – Dec 31</text><text x="760" y="1316" class="foot" fill="#8b949e">Less</text>
+  <text x="500" y="1108" class="big-contrib" fill="#f0f6fc">0</text><text x="615" y="1108" class="foot" fill="#8b949e">this year</text>
+  <rect x="500" y="1233" width="15" height="15" rx="3" fill="#161b22" class="anim-pop" style="animation-delay:1.900s"/>
+  <text x="720" y="1172" class="streak-num" fill="#56d364">0 days</text><text x="720" y="1192" class="foot" fill="#8b949e">Current streak</text><text x="720" y="1230" class="streak-num" fill="#56d364">0 days</text><text x="720" y="1250" class="foot" fill="#8b949e">Active this year</text>
+  <text x="500" y="1316" class="foot" fill="#8b949e">Jan 1 – Jan 1</text><text x="760" y="1316" class="foot" fill="#8b949e">Less</text>
   <rect x="796" y="1305" width="12" height="12" rx="2" fill="#161b22"/>
   <rect x="812" y="1305" width="12" height="12" rx="2" fill="#033a16"/>
   <rect x="828" y="1305" width="12" height="12" rx="2" fill="#196c2e"/>

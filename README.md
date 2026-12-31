@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="card.png" />
-    <img src="card.svg" width="960" alt="Chaitanya Toraskar — AI Web Engineer & Data Analyst. 296 contributions in 2026." />
+    <img src="card.svg" width="960" alt="Chaitanya Toraskar — AI Web Engineer & Data Analyst. 0 contributions in 2027." />
   </picture>
 </p>
 
@@ -13,12 +13,12 @@
 </p>
 
 <details>
-  <summary>Plain-text profile summary &amp; numbers (2026-01-01 to 2026-12-31)</summary>
+  <summary>Plain-text profile summary &amp; numbers (2027-01-01 to 2027-01-01)</summary>
 
   - **Name &amp; Role:** Chaitanya Toraskar (`@chaitanyachaitanyatoraskar-svg`) — AI Web Engineer & Data Analyst, Brotocol / University of Mumbai (MUMBAI, IN).
   - **About:** B.Sc. IT student building AI web platforms, ERP analytics, and full-stack SaaS. Shipping Next.js, Python, SQL, and Power BI systems from Mumbai, India.
-  - **Public Activity (2026-01-01 to 2026-12-31):** 270 commits, 2 pull requests, 0 issues, and 24 repositories created.
-  - **Contributions:** 296 total contributions this year, with a current streak of 0 days and 178 active days out of 365 days.
+  - **Public Activity (2027-01-01 to 2027-01-01):** 0 commits, 0 pull requests, 0 issues, and 0 repositories created.
+  - **Contributions:** 0 total contributions this year, with a current streak of 0 days and 0 active days out of 1 days.
   - **Languages Most Used (public, non-fork repos):** JavaScript (40.5%), TypeScript (28.4%), Python (22.9%), CSS (3.9%), Other (4.2%).
   - **Stack:** TypeScript, JavaScript, Python, HTML, CSS, React, Next.js, Tailwind, Node.js, FastAPI, Django, Express, Postgres, MySQL, SQLite, Git.
 
