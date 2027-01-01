@@ -2,7 +2,7 @@
   "username": "chaitanyachaitanyatoraskar-svg",
   "timezone": "Asia/Kolkata",
   "start_date": "2027-01-01",
-  "end_date": "2027-01-01",
+  "end_date": "2027-01-02",
   "source": "graphql",
   "total_contributions": 0,
   "commits": 0,
@@ -11,7 +11,7 @@
   "repos_created": 0,
   "current_streak": 0,
   "active_days": 0,
-  "total_days": 1,
+  "total_days": 2,
   "languages": [
     {
       "name": "JavaScript",
@@ -45,6 +45,12 @@
       "count": 0,
       "level": 0,
       "weekday": 5
+    },
+    {
+      "date": "2027-01-02",
+      "count": 0,
+      "level": 0,
+      "weekday": 6
     }
   ]
 }
